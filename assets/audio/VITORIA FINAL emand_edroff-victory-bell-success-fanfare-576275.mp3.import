@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://doufl6nrmhu6h"
+path="res://.godot/imported/VITORIA FINAL emand_edroff-victory-bell-success-fanfare-576275.mp3-d649d4b21c7d7716e758237737ce49ff.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/VITORIA FINAL emand_edroff-victory-bell-success-fanfare-576275.mp3"
+dest_files=["res://.godot/imported/VITORIA FINAL emand_edroff-victory-bell-success-fanfare-576275.mp3-d649d4b21c7d7716e758237737ce49ff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

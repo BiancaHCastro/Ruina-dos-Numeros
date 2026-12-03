@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://c1b24fbkgicfr"]
+
+[ext_resource type="Script" uid="uid://dxt2dllox40t" path="res://scripts/resultado.gd" id="1_ivjra"]
+[ext_resource type="FontFile" uid="uid://dm3ch1vmt4ixr" path="res://assets/Fonts/font.ttf" id="2_n61np"]
+[ext_resource type="Texture2D" uid="uid://wpofy46pcnr1" path="res://assets/Sprites/Imagem_masmorra.jpeg" id="2_t8npu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t8npu"]
+bg_color = Color(0.08235294, 0.101960786, 0.16862746, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8352941, 0.7058824, 0.35686275, 1)
+expand_margin_left = 16.0
+expand_margin_top = 16.0
+expand_margin_right = 16.0
+expand_margin_bottom = 16.0
+
+[node name="Resultado" type="Control" unique_id=415848366]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ivjra")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1387582060]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_t8npu")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=215125359]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=617862410]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="PainelPontuacao" type="PanelContainer" parent="CenterContainer/VBoxContainer" unique_id=1010544482]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_t8npu")
+
+[node name="PontuacaoLabel" type="Label" parent="CenterContainer/VBoxContainer/PainelPontuacao" unique_id=995268683]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_n61np")
+theme_override_font_sizes/font_size = 18
+text = "Pontuação: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="JogarNovamenteButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2062165594]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_n61np")
+text = "Jogar novamente"
+
+[node name="MenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=985636333]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_n61np")
+text = "Voltar ao menu"
+
+[node name="VoltarExploracaoButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=576678117]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_n61np")
+text = "Voltar a exploração
+"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/VoltarExploracaoButton" to="." method="_on_voltar_exploracao_button_pressed"]

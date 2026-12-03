@@ -1,0 +1,810 @@
+[gd_scene format=4 uid="uid://bo76w62m4bfh1"]
+
+[ext_resource type="Texture2D" uid="uid://c8ajh6m4edv0" path="res://assets/dungeon/Tiles/tile_0048.png" id="1_2qbew"]
+[ext_resource type="Script" uid="uid://b24gl65dx8wa7" path="res://scripts/jogador.gd" id="1_5gs25"]
+[ext_resource type="Texture2D" uid="uid://dmsyt47q33q5y" path="res://assets/dungeon/Tiles/tile_0051.png" id="2_fu2tn"]
+[ext_resource type="Texture2D" uid="uid://bkru0aulkh3l6" path="res://assets/dungeon/Tiles/tile_0014.png" id="3_4vaes"]
+[ext_resource type="Texture2D" uid="uid://cjyljsgkp1lum" path="res://assets/dungeon/Tiles/tile_0046.png" id="4_4vaes"]
+[ext_resource type="Texture2D" uid="uid://bcejav6y3vbr" path="res://assets/dungeon/Tiles/tile_0052.png" id="4_tbt1b"]
+[ext_resource type="Texture2D" uid="uid://daod62u0i2swp" path="res://assets/dungeon/Tiles/tile_0053.png" id="5_7du3f"]
+[ext_resource type="Texture2D" uid="uid://c1th3myxfi1q7" path="res://assets/dungeon/Tiles/tile_0047.png" id="5_tbt1b"]
+[ext_resource type="Texture2D" uid="uid://rnbbm406j4ku" path="res://assets/dungeon/Tiles/tile_0045.png" id="6_7du3f"]
+[ext_resource type="Texture2D" uid="uid://b7x4to55jfvgb" path="res://assets/dungeon/Tiles/tile_0049.png" id="6_ap1wp"]
+[ext_resource type="Texture2D" uid="uid://ccd88gyktnhy1" path="res://assets/dungeon/Tiles/tile_0027.png" id="7_ap1wp"]
+[ext_resource type="Texture2D" uid="uid://ccbc5kmkthgpt" path="res://assets/dungeon/Tiles/tile_0042.png" id="7_yhqd7"]
+[ext_resource type="Texture2D" uid="uid://cibpamut5ddl0" path="res://assets/dungeon/Tiles/tile_0008.png" id="8_6u0xd"]
+[ext_resource type="Texture2D" uid="uid://dl5vhktfwmc2n" path="res://assets/dungeon/Tiles/tile_0029.png" id="8_e0ywy"]
+[ext_resource type="Texture2D" uid="uid://bogqsbxifmap7" path="res://assets/dungeon/Tiles/tile_0018.png" id="9_gcevr"]
+[ext_resource type="Texture2D" uid="uid://dutikxqo5dq21" path="res://assets/dungeon/Tiles/tile_0020.png" id="9_wnfsh"]
+[ext_resource type="Texture2D" uid="uid://bfskgt7jxi8ui" path="res://assets/dungeon/Tiles/tile_0007.png" id="10_fr5wx"]
+[ext_resource type="Texture2D" uid="uid://cdaf4giuaat84" path="res://assets/dungeon/Tiles/tile_0057.png" id="11_f1qc6"]
+[ext_resource type="Texture2D" uid="uid://wa2hcwckoh22" path="res://assets/dungeon/Tiles/tile_0019.png" id="12_76iwr"]
+[ext_resource type="Texture2D" uid="uid://bot2d2myxje4e" path="res://assets/Sprites/granaTileset.png" id="13_yay7g"]
+[ext_resource type="Texture2D" uid="uid://dusce004f6ms5" path="res://assets/dungeon/Tiles/tile_0041.png" id="14_672du"]
+[ext_resource type="Script" uid="uid://cfh8s4a28ld8a" path="res://scripts/porta.gd" id="14_ap1wp"]
+[ext_resource type="FontFile" uid="uid://dm3ch1vmt4ixr" path="res://assets/Fonts/font.ttf" id="15_yhqd7"]
+[ext_resource type="Texture2D" uid="uid://cx7eevlt8liui" path="res://assets/dungeon/Tiles/tile_0059.png" id="16_5fhph"]
+[ext_resource type="Script" uid="uid://chwbssb6nvw27" path="res://scripts/porta_quiz.gd" id="20_wnfsh"]
+[ext_resource type="Texture2D" uid="uid://sh4crtqw4agx" path="res://assets/dungeon/Tiles/tile_0033.png" id="21_d3bxr"]
+[ext_resource type="Script" uid="uid://dm1leimiu7haq" path="res://scripts/pilar_1.gd" id="21_fr5wx"]
+[ext_resource type="Script" uid="uid://cysyabte5kbnj" path="res://scripts/pilar_2.gd" id="22_4vxny"]
+[ext_resource type="Texture2D" uid="uid://cdundxvhiffpl" path="res://assets/dungeon/Tiles/tile_0021.png" id="22_8aqbh"]
+[ext_resource type="Script" uid="uid://c7jwaoj50irgw" path="res://scripts/pilar_3.gd" id="23_yay7g"]
+[ext_resource type="Script" uid="uid://4lt3vmewhvam" path="res://scripts/pilar_4.gd" id="24_672du"]
+[ext_resource type="Texture2D" uid="uid://dsc3iyfa5hq1e" path="res://assets/dungeon/Tiles/tile_0096.png" id="28_fq4rd"]
+[ext_resource type="Script" uid="uid://dsh3jem4yn0gh" path="res://scripts/tutorial_inicial.gd" id="28_t061c"]
+[ext_resource type="AudioStream" uid="uid://c7v7ma88ll3oo" path="res://assets/audio/The Icy Cave.mp3" id="34_5fhph"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_085hl"]
+texture = ExtResource("1_2qbew")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6u0xd"]
+texture = ExtResource("2_fu2tn")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wnfsh"]
+texture = ExtResource("3_4vaes")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7du3f"]
+texture = ExtResource("4_4vaes")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ap1wp"]
+texture = ExtResource("5_tbt1b")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yhqd7"]
+texture = ExtResource("6_7du3f")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e0ywy"]
+texture = ExtResource("7_ap1wp")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fq4rd"]
+texture = ExtResource("8_6u0xd")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w0sdq"]
+texture = ExtResource("9_wnfsh")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d3bxr"]
+texture = ExtResource("10_fr5wx")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xbk02"]
+texture = ExtResource("11_f1qc6")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f1qc6"]
+texture = ExtResource("9_gcevr")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fr5wx"]
+texture = ExtResource("4_tbt1b")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5fhph"]
+texture = ExtResource("13_yay7g")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+21:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+21:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+20:6/0 = 0
+21:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+21:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+21:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+21:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+19:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+16:12/0 = 0
+17:12/0 = 0
+18:12/0 = 0
+19:12/0 = 0
+20:12/0 = 0
+21:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+20:15/0 = 0
+21:15/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l7utu"]
+texture = ExtResource("14_672du")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4y848"]
+texture = ExtResource("16_5fhph")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h7e3i"]
+texture = ExtResource("4_4vaes")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xj382"]
+texture = ExtResource("5_tbt1b")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8aqbh"]
+texture = ExtResource("12_76iwr")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_76iwr"]
+texture = ExtResource("5_7du3f")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_exweo"]
+texture = ExtResource("6_ap1wp")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4vxny"]
+texture = ExtResource("7_yhqd7")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yay7g"]
+texture = ExtResource("3_4vaes")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_672du"]
+texture = ExtResource("8_e0ywy")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t061c"]
+texture = ExtResource("9_gcevr")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_rv1d8"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_085hl")
+sources/1 = SubResource("TileSetAtlasSource_6u0xd")
+sources/2 = SubResource("TileSetAtlasSource_fr5wx")
+sources/4 = SubResource("TileSetAtlasSource_76iwr")
+sources/5 = SubResource("TileSetAtlasSource_exweo")
+sources/6 = SubResource("TileSetAtlasSource_4vxny")
+sources/7 = SubResource("TileSetAtlasSource_yay7g")
+sources/8 = SubResource("TileSetAtlasSource_672du")
+sources/9 = SubResource("TileSetAtlasSource_t061c")
+sources/10 = SubResource("TileSetAtlasSource_wnfsh")
+sources/11 = SubResource("TileSetAtlasSource_7du3f")
+sources/12 = SubResource("TileSetAtlasSource_ap1wp")
+sources/13 = SubResource("TileSetAtlasSource_yhqd7")
+sources/14 = SubResource("TileSetAtlasSource_e0ywy")
+sources/3 = SubResource("TileSetAtlasSource_8aqbh")
+sources/15 = SubResource("TileSetAtlasSource_fq4rd")
+sources/16 = SubResource("TileSetAtlasSource_w0sdq")
+sources/17 = SubResource("TileSetAtlasSource_d3bxr")
+sources/19 = SubResource("TileSetAtlasSource_f1qc6")
+sources/20 = SubResource("TileSetAtlasSource_5fhph")
+sources/21 = SubResource("TileSetAtlasSource_l7utu")
+sources/18 = SubResource("TileSetAtlasSource_xbk02")
+sources/22 = SubResource("TileSetAtlasSource_4y848")
+sources/23 = SubResource("TileSetAtlasSource_h7e3i")
+sources/24 = SubResource("TileSetAtlasSource_xj382")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_crkui"]
+texture = ExtResource("14_672du")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_xbk02"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_crkui")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7du3f"]
+size = Vector2(16, 19)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f1qc6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_d3bxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_8aqbh")
+}],
+"loop": false,
+"name": &"abrir",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7du3f")
+}],
+"loop": true,
+"name": &"fechada",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhqd7"]
+bg_color = Color(0.09019608, 0.09803922, 0.13725491, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.38431373, 0.40784314, 0.4745098, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wnfsh"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fr5wx"]
+size = Vector2(16, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_76iwr"]
+size = Vector2(18, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7mja"]
+size = Vector2(14, 14)
+
+[node name="Fase" type="Node2D" unique_id=2131962387]
+
+[node name="Cenario" type="Node2D" parent="." unique_id=728615156]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Cenario" unique_id=360861553]
+tile_map_data = PackedByteArray("AAAAAP//AAAAAAAAAAAAAP7/AAAAAAAAAAAAAP3/AAAAAAAAAAAAAPz/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAABAPz/AAAAAAAAAAACAPz/AAAAAAAAAAADAPz/AAAAAAAAAAAEAPz/AAAAAAAAAAAFAPz/AAAAAAAAAAAGAPz/AAAAAAAAAAAHAPz/AAAAAAAAAAAIAPz/AAAAAAAAAAAJAPz/AQAAAAAAAHD///z/AAAAAAAAAAD+//z/AAAAAAAAAAD9//z/AAAAAAAAAAD7//z/AAAAAAAAAAD6//z/AAAAAAAAAAD5//z/AAAAAAAAAAD4//z/AAAAAAAAAAD3//z/AQAAAAAAAGD3//3/AQAAAAAAAGD3//7/AQAAAAAAAGD3////AQAAAAAAAGD4////AAAAAAAAAAD4/wAAAAAAAAAAAAD3/wAAAQAAAAAAAGD3/wEAAQAAAAAAAGD3/wIAAQAAAAAAAGD3/wMAAgAAAAAAADD7/wMAAAAAAAAAAAD8/wMAAAAAAAAAAAD9/wMAAAAAAAAAAAD//wMAAAAAAAAAAAABAAMAAAAAAAAAAAACAAMAAAAAAAAAAAADAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAHAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAAJAAMAAgAAAAAAAFAJAAIAAQAAAAAAAHAJAAEAAQAAAAAAAHAJAAAABgAAAAAAAAAJAP//BgAAAAAAAAAJAP7/AQAAAAAAAHAJAP3/AQAAAAAAAHD7////AAAAAAAAAAD7//7/AAAAAAAAAAD7//3/AAAAAAAAAAD6//3/AAAAAAAAAAD5//3/AAAAAAAAAAD4//3/AAAAAAAAAAD4//7/AAAAAAAAAAD5//7/AAAAAAAAAAD5////AAAAAAAAAAD5/wAAAAAAAAAAAAD5/wEAAAAAAAAAAAD4/wEAAAAAAAAAAAD4/wIAAAAAAAAAAAD5/wIAAAAAAAAAAAD6/wIAAAAAAAAAAAD6/wEAAAAAAAAAAAD6/wAAAAAAAAAAAAD6////AAAAAAAAAAD6//7/AAAAAAAAAAD7/wAAAAAAAAAAAAD7/wEAAAAAAAAAAAD7/wIABQAAAAAAAAD8/wIAAAAAAAAAAAD8/wEAAAAAAAAAAAD9//3/AAAAAAAAAAD9//7/BQAAAAAAAAD9////AAAAAAAAAAD9/wAAAAAAAAAAAAD+/wIAAAAAAAAAAAD+/wEAAAAAAAAAAAD+/wAAAAAAAAAAAAD+////AAAAAAAAAAD+//7/AAAAAAAAAAD+//3/AAAAAAAAAAD///3/AAAAAAAAAAD///7/AAAAAAAAAAD/////AAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAD//wIAAAAAAAAAAAAGAP//AAAAAAAAAAAGAP7/AAAAAAAAAAAGAP3/AAAAAAAAAAAFAP3/BQAAAAAAABAEAP3/AAAAAAAAAAADAP3/AAAAAAAAAAACAP3/AAAAAAAAAAABAP3/AAAAAAAAAAABAP7/AAAAAAAAAAABAP//AAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAACAAIAAAAAAAAAAAACAAEAAAAAAAAAAAACAAAAAAAAAAAAAAACAP//AAAAAAAAAAACAP7/AAAAAAAAAAADAP7/AAAAAAAAAAADAP//AAAAAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAEABQAAAAAAADAEAAAAAAAAAAAAAAAEAP//AAAAAAAAAAAEAP7/AAAAAAAAAAAFAP7/AAAAAAAAAAAFAP//AAAAAAAAAAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAGAAIAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAHAP//AAAAAAAAAAAHAP7/AAAAAAAAAAAHAP3/AAAAAAAAAAAIAP3/AAAAAAAAAAAIAP7/AAAAAAAAAAAIAP//BgAAAAAAAAAIAAAABgAAAAAAAAAIAAEAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAIAAIAAAAAAAAAAAD4//v/AQAAAAAAAAD+//v/AQAAAAAAAAAEAPv/AQAAAAAAAAAFAPv/AQAAAAAAAAAIAPv/AQAAAAAAAAAJAPv/AgAAAAAAAAD5//v/BAAAAAAAAAD3//v/AgAAAAAAAGD9//v/AQAAAAAAAAD///v/AQAAAAAAAAAAAPv/AQAAAAAAAAABAPv/AQAAAAAAAAACAPv/AQAAAAAAAAADAPv/AQAAAAAAAAAGAPv/BAAAAAAAAAAHAPv/BAAAAAAAAFD8//v/BAAAAAAAAFD6//v/BAAAAAAAAFD8//z/AAAAAAAAAAD8//3/AAAAAAAAAAD8//7/AAAAAAAAAAD8////AAAAAAAAAAD8/wAAAAAAAAAAAAD9/wEAAAAAAAAAAAD9/wIAAAAAAAAAAAD+/wMAAAAAAAAAAAD7//v/AQAAAAAAAAD4//r/BwAAAAAAAAD5//r/BwAAAAAAAAD6//r/BwAAAAAAAAD7//r/CAAAAAAAAAD8//r/BwAAAAAAAAD9//r/BwAAAAAAAAD+//r/BwAAAAAAAAD///r/BwAAAAAAAAABAPr/BwAAAAAAAAACAPr/BwAAAAAAAAADAPr/BwAAAAAAAAAEAPr/BwAAAAAAAAAFAPr/CAAAAAAAAAAGAPr/BwAAAAAAAAAHAPr/BwAAAAAAAAAIAPr/BwAAAAAAAAD4/wMAAAAAAAAAAAD5/wMAAAAAAAAAAAD6/wMAAAAAAAAAAAD4/wQABwAAAAAAAAD5/wQABwAAAAAAAAD6/wQACQAAAAAAAAD7/wQABwAAAAAAAAD8/wQABwAAAAAAAAD9/wQABwAAAAAAAAD+/wQABwAAAAAAAAD//wQABwAAAAAAAAAAAAQABwAAAAAAAAABAAQABwAAAAAAAAACAAQABwAAAAAAAAADAAQABwAAAAAAAAAEAAQABwAAAAAAAAAFAAQABwAAAAAAAAAGAAQACQAAAAAAAAAHAAQABwAAAAAAAAAIAAQABwAAAAAAAAD3//r/CgAAAAAAAAAJAPr/CgAAAAAAAAAJAAQACgAAAAAAAAD3/wQACgAAAAAAAAD2/wMACgAAAAAAAGD2/wIACgAAAAAAAGD2/wEACgAAAAAAAGD2/wAACgAAAAAAAGD2////CgAAAAAAAGD2//7/CgAAAAAAAGD2//3/CgAAAAAAAGD2//z/CgAAAAAAAGD2//v/CgAAAAAAAGAKAAMACgAAAAAAAHAKAAIACgAAAAAAAHAKAAEACgAAAAAAAHAKAP7/CgAAAAAAAHAKAP3/CgAAAAAAAHAKAPz/CgAAAAAAAHAKAPv/CgAAAAAAAHD2//r/CgAAAAAAAAAKAPr/CgAAAAAAAAAKAAQACgAAAAAAAAD2/wQACgAAAAAAAAD6/+//BwAAAAAAAAD6//D/BwAAAAAAAAD6//H/BwAAAAAAAAD6//L/BwAAAAAAAAD6//P/BwAAAAAAAAD6//T/BwAAAAAAAAD7/+//BwAAAAAAAAD7//D/AgAAAAAAABD7//H/AQAAAAAAAGD7//L/AQAAAAAAAGD7//P/AQAAAAAAAGD7//T/AQAAAAAAAGD8/+//EAAAAAAAAAD8//D/AQAAAAAAAAD8//H/AAAAAAAAAAD8//L/BQAAAAAAADD8//P/AAAAAAAAAAD8//T/AAAAAAAAAAD9/+//BwAAAAAAAAD9//D/AQAAAAAAAAD9//H/AAAAAAAAAAD9//L/AAAAAAAAAAD9//P/AAAAAAAAAAD9//T/AAAAAAAAAAD+/+//BwAAAAAAAAD+//D/AQAAAAAAAAD+//H/AAAAAAAAAAD+//L/AAAAAAAAAAD+//P/AQAAAAAAAAD+//T/AAAAAAAAAAD///D/AAAAAAAAAAD///H/AAAAAAAAAAD///L/AAAAAAAAAAD///P/AAAAAAAAAAD///T/AAAAAAAAAAAAAPD/AQAAAAAAAAAAAPH/AAAAAAAAAAAAAPL/AAAAAAAAAAAAAPP/AAAAAAAAAAAAAPT/AAAAAAAAAAABAPD/AAAAAAAAAAABAPH/AAAAAAAAAAABAPL/AAAAAAAAAAABAPP/AAAAAAAAAAABAPT/AAAAAAAAAAACAO//BwAAAAAAAAACAPD/AQAAAAAAAAACAPH/AAAAAAAAAAACAPL/AAAAAAAAAAACAPP/AQAAAAAAAAACAPT/AAAAAAAAAAADAO//BwAAAAAAAAADAPD/AQAAAAAAAAADAPH/AAAAAAAAAAADAPL/AAAAAAAAAAADAPP/AAAAAAAAAAADAPT/AAAAAAAAAAAEAO//AwAAAAAAAAAEAPD/AQAAAAAAAAAEAPH/AAAAAAAAAAAEAPL/AAAAAAAAAAAEAPP/AAAAAAAAAAAEAPT/AAAAAAAAAAAFAO//BwAAAAAAAAAFAPD/AgAAAAAAAAAFAPH/AQAAAAAAAFAFAPL/AQAAAAAAAFAFAPP/AQAAAAAAAFAFAPT/AQAAAAAAAFAGAO//BwAAAAAAAAAGAPD/BwAAAAAAAAAGAPH/BwAAAAAAAAAGAPL/BwAAAAAAAAAGAPP/BwAAAAAAAAAGAPT/BwAAAAAAAAD6//X/BwAAAAAAAAD6//b/BwAAAAAAAAD6//f/EQAAAAAAAAD6//j/BwAAAAAAAAD6//n/BwAAAAAAAAD7//X/AQAAAAAAAGD7//b/AQAAAAAAAGD7//f/AQAAAAAAAGD7//j/AQAAAAAAAGD7//n/AgAAAAAAADD8//X/AAAAAAAAAAD8//b/AAAAAAAAAAD8//f/AAAAAAAAAAD8//j/AAAAAAAAAAD8//n/AQAAAAAAACD9//X/AAAAAAAAAAD9//b/AAAAAAAAAAD9//f/AAAAAAAAAAD9//j/AAAAAAAAAAD9//n/AQAAAAAAACD+//X/AAAAAAAAAAD+//b/AQAAAAAAAAD+//f/AAAAAAAAAAD+//j/AAAAAAAAAAD+//n/AQAAAAAAACD///X/AAAAAAAAAAD///b/AAAAAAAAAAD///f/AAAAAAAAAAD///j/AAAAAAAAAAD///n/BQAAAAAAABAAAPX/BQAAAAAAABAAAPb/AAAAAAAAAAAAAPf/AAAAAAAAAAAAAPj/AAAAAAAAAAAAAPn/AAAAAAAAAAABAPX/AAAAAAAAAAABAPb/AAAAAAAAAAABAPf/AAAAAAAAAAABAPj/AAAAAAAAAAABAPn/AAAAAAAAAAACAPX/AAAAAAAAAAACAPb/AQAAAAAAAAACAPf/AAAAAAAAAAACAPj/AAAAAAAAAAACAPn/AQAAAAAAACADAPX/BQAAAAAAAAADAPb/AAAAAAAAAAADAPf/AAAAAAAAAAADAPj/AAAAAAAAAAADAPn/AQAAAAAAACAEAPX/AAAAAAAAAAAEAPb/AAAAAAAAAAAEAPf/AAAAAAAAAAAEAPj/AAAAAAAAAAAEAPn/AQAAAAAAACAFAPX/AQAAAAAAAFAFAPb/AQAAAAAAAFAFAPf/AQAAAAAAAFAFAPj/AQAAAAAAAFAFAPn/AgAAAAAAAFAGAPX/BwAAAAAAAAAGAPb/BwAAAAAAAAAGAPf/DwAAAAAAAAAGAPj/BwAAAAAAAAAGAPn/BwAAAAAAAAAKAP//FwAAAAAAAFAKAAAAGAAAAAAAAFABAO//BwAAAAAAAAD//+//BwAAAAAAAAALAP//FgAAAAAAAGAMAP//FgAAAAAAAGANAP//FgAAAAAAAGAOAP//FgAAAAAAAGAOAAAAEgAAAAAAAGANAAAAEgAAAAAAAGAMAAAAEgAAAAAAAGALAAAAEgAAAAAAAGA=")
+tile_set = SubResource("TileSet_rv1d8")
+
+[node name="EspinhosLayer" type="TileMapLayer" parent="Cenario" unique_id=1868092673]
+tile_map_data = PackedByteArray("AAAAAPH/AAAAAAAAAAD///D/AAAAAAAAAAABAPD/AAAAAAAAAAA=")
+tile_set = SubResource("TileSet_xbk02")
+
+[node name="Porta" type="Area2D" parent="Cenario" unique_id=1045311473]
+position = Vector2(8, -88)
+script = ExtResource("14_ap1wp")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Porta" unique_id=1800967227]
+visible = false
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_7du3f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Cenario/Porta" unique_id=1133039138]
+sprite_frames = SubResource("SpriteFrames_f1qc6")
+animation = &"fechada"
+autoplay = "fechada"
+
+[node name="PainelMensagem" type="Panel" parent="Cenario/Porta" unique_id=843612119]
+visible = false
+offset_left = -68.0
+offset_top = -40.0
+offset_right = 132.0
+offset_bottom = -16.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_yhqd7")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/Porta" unique_id=1835961522]
+visible = false
+offset_left = -65.0
+offset_top = -35.0
+offset_right = 129.0
+offset_bottom = -12.0
+theme_override_colors/font_color = Color(0.9490196, 0.9019608, 0.78431374, 1)
+theme_override_fonts/font = ExtResource("15_yhqd7")
+text = "Pressione E para entrar"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Cenario/Porta" unique_id=155757654]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Porta/StaticBody2D" unique_id=1973400325]
+shape = SubResource("RectangleShape2D_wnfsh")
+
+[node name="PortaQuiz" type="Area2D" parent="Cenario" unique_id=1906410033]
+position = Vector2(8, -264)
+script = ExtResource("20_wnfsh")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/PortaQuiz" unique_id=1934981085]
+visible = false
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_7du3f")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/PortaQuiz" unique_id=603947193]
+texture = ExtResource("6_7du3f")
+
+[node name="PainelMensagem" type="Panel" parent="Cenario/PortaQuiz" unique_id=373964837]
+visible = false
+offset_left = -68.0
+offset_top = -40.0
+offset_right = 132.0
+offset_bottom = -16.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_yhqd7")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/PortaQuiz" unique_id=313099645]
+visible = false
+offset_left = -65.0
+offset_top = -35.0
+offset_right = 129.0
+offset_bottom = -12.0
+theme_override_colors/font_color = Color(0.9490196, 0.9019608, 0.78431374, 1)
+theme_override_fonts/font = ExtResource("15_yhqd7")
+text = "Pressione E para entrar"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Cenario/PortaQuiz" unique_id=2057024063]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/PortaQuiz/StaticBody2D" unique_id=841265642]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_fr5wx")
+
+[node name="Puzzle1PA" type="Node2D" parent="Cenario" unique_id=1023164323]
+position = Vector2(11, -86)
+
+[node name="Pilar1" type="Sprite2D" parent="Cenario/Puzzle1PA" unique_id=1428697071]
+position = Vector2(-35, -113)
+texture = ExtResource("9_gcevr")
+script = ExtResource("21_fr5wx")
+metadata/_edit_group_ = true
+
+[node name="AreaInteracao" type="Area2D" parent="Cenario/Puzzle1PA/Pilar1" unique_id=432012238]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Puzzle1PA/Pilar1/AreaInteracao" unique_id=156869165]
+shape = SubResource("RectangleShape2D_76iwr")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/Puzzle1PA/Pilar1" unique_id=1429034821]
+visible = false
+offset_left = -5.0
+offset_top = -20.0
+offset_right = 120.0
+offset_bottom = 3.0
+theme_override_font_sizes/font_size = 8
+text = "Pressione E para interagir"
+horizontal_alignment = 1
+
+[node name="Pilar2" type="Sprite2D" parent="Cenario/Puzzle1PA" unique_id=381827286]
+position = Vector2(29, -113)
+texture = ExtResource("9_gcevr")
+script = ExtResource("22_4vxny")
+metadata/_edit_group_ = true
+
+[node name="AreaInteracao" type="Area2D" parent="Cenario/Puzzle1PA/Pilar2" unique_id=531022323]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Puzzle1PA/Pilar2/AreaInteracao" unique_id=1492275788]
+shape = SubResource("RectangleShape2D_76iwr")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/Puzzle1PA/Pilar2" unique_id=1897018188]
+visible = false
+offset_left = -5.0
+offset_top = -20.0
+offset_right = 120.0
+offset_bottom = 3.0
+theme_override_font_sizes/font_size = 8
+text = "Pressione E para interagir"
+horizontal_alignment = 1
+
+[node name="Pilar3" type="Sprite2D" parent="Cenario/Puzzle1PA" unique_id=1479809450]
+position = Vector2(-35, -65)
+texture = ExtResource("9_gcevr")
+script = ExtResource("23_yay7g")
+metadata/_edit_group_ = true
+
+[node name="AreaInteracao" type="Area2D" parent="Cenario/Puzzle1PA/Pilar3" unique_id=1884078080]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Puzzle1PA/Pilar3/AreaInteracao" unique_id=1839972997]
+shape = SubResource("RectangleShape2D_76iwr")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/Puzzle1PA/Pilar3" unique_id=380774758]
+visible = false
+offset_left = -5.0
+offset_top = -20.0
+offset_right = 120.0
+offset_bottom = 3.0
+theme_override_font_sizes/font_size = 8
+text = "Pressione E para interagir"
+horizontal_alignment = 1
+
+[node name="Pilar4" type="Sprite2D" parent="Cenario/Puzzle1PA" unique_id=2051999294]
+position = Vector2(29, -65)
+texture = ExtResource("9_gcevr")
+script = ExtResource("24_672du")
+metadata/_edit_group_ = true
+
+[node name="AreaInteracao" type="Area2D" parent="Cenario/Puzzle1PA/Pilar4" unique_id=552952559]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Puzzle1PA/Pilar4/AreaInteracao" unique_id=1753447220]
+shape = SubResource("RectangleShape2D_76iwr")
+
+[node name="MensagemLabel" type="Label" parent="Cenario/Puzzle1PA/Pilar4" unique_id=929325180]
+visible = false
+offset_left = -5.0
+offset_top = -20.0
+offset_right = 120.0
+offset_bottom = 3.0
+theme_override_font_sizes/font_size = 8
+text = "Pressione E para interagir"
+horizontal_alignment = 1
+
+[node name="NumeroFaltante" type="Label" parent="Cenario/Puzzle1PA/Pilar4" unique_id=1410918139]
+offset_left = -4.0
+offset_top = -5.0
+offset_right = 4.0
+offset_bottom = 9.0
+theme_override_fonts/font = ExtResource("15_yhqd7")
+theme_override_font_sizes/font_size = 10
+text = "?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RespostaInput" type="LineEdit" parent="Cenario/Puzzle1PA/Pilar4" unique_id=1567830098]
+visible = false
+offset_right = 68.5
+offset_bottom = 31.0
+
+[node name="Jogador" type="CharacterBody2D" parent="." unique_id=1289873696]
+position = Vector2(128, 0)
+script = ExtResource("1_5gs25")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Jogador" unique_id=1430899813]
+texture = ExtResource("28_fq4rd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Jogador" unique_id=1456023332]
+shape = SubResource("RectangleShape2D_x7mja")
+
+[node name="Camera2D" type="Camera2D" parent="Jogador" unique_id=689892537]
+zoom = Vector2(2.5, 2.5)
+
+[node name="TutorialInicial" type="CanvasLayer" parent="." unique_id=579615456]
+script = ExtResource("28_t061c")
+
+[node name="FundoEscuro" type="ColorRect" parent="TutorialInicial" unique_id=113125377]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="PainelTutorial" type="PanelContainer" parent="TutorialInicial" unique_id=617943044]
+custom_minimum_size = Vector2(500, 350)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -198.5
+offset_right = 250.0
+offset_bottom = 198.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Conteudo" type="VBoxContainer" parent="TutorialInicial/PainelTutorial" unique_id=1614891467]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="TutorialInicial/PainelTutorial/Conteudo" unique_id=930521706]
+layout_mode = 2
+text = "A RUÍNA DOS NÚMEROS"
+
+[node name="TextoComandos" type="Label" parent="TutorialInicial/PainelTutorial/Conteudo" unique_id=493496799]
+layout_mode = 2
+text = "MOVIMENTAÇÃO
+W A S D ou setas direcionais
+
+INTERAÇÃO
+Aproxime-se de objetos e pressione E.
+
+DESAFIOS
+Digite sua resposta e pressione Enter
+para confirmar.
+
+OBJETIVO
+Explore as ruínas até encontrar a porta de saída de cada área. Interaja com ela para iniciar o quiz e responda corretamente aos desafios de progressão aritmética para desbloquear o caminho.
+
+Avance pelas ruínas, supere os desafios e descubra o que está escondido neste lugar."
+autowrap_mode = 2
+
+[node name="BotaoComecar" type="Button" parent="TutorialInicial/PainelTutorial/Conteudo" unique_id=598356233]
+layout_mode = 2
+text = "COMEÇAR"
+
+[node name="MusicaFase" type="AudioStreamPlayer2D" parent="." unique_id=750801947 groups=["musica_ambiente"]]
+visible = false
+stream = ExtResource("34_5fhph")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
+
+[connection signal="body_entered" from="Cenario/Porta" to="Cenario/Porta" method="_on_body_entered"]
+[connection signal="body_exited" from="Cenario/Porta" to="Cenario/Porta" method="_on_body_exited"]
+[connection signal="body_entered" from="Cenario/PortaQuiz" to="Cenario/PortaQuiz" method="_on_body_entered"]
+[connection signal="body_exited" from="Cenario/PortaQuiz" to="Cenario/PortaQuiz" method="_on_body_exited"]
+[connection signal="body_entered" from="Cenario/Puzzle1PA/Pilar1/AreaInteracao" to="Cenario/Puzzle1PA/Pilar1" method="_on_area_interacao_body_entered"]
+[connection signal="body_exited" from="Cenario/Puzzle1PA/Pilar1/AreaInteracao" to="Cenario/Puzzle1PA/Pilar1" method="_on_area_interacao_body_exited"]
+[connection signal="body_entered" from="Cenario/Puzzle1PA/Pilar2/AreaInteracao" to="Cenario/Puzzle1PA/Pilar2" method="_on_area_interacao_body_entered"]
+[connection signal="body_exited" from="Cenario/Puzzle1PA/Pilar2/AreaInteracao" to="Cenario/Puzzle1PA/Pilar2" method="_on_area_interacao_body_exited"]
+[connection signal="body_entered" from="Cenario/Puzzle1PA/Pilar3/AreaInteracao" to="Cenario/Puzzle1PA/Pilar3" method="_on_area_interacao_body_entered"]
+[connection signal="body_exited" from="Cenario/Puzzle1PA/Pilar3/AreaInteracao" to="Cenario/Puzzle1PA/Pilar3" method="_on_area_interacao_body_exited"]
+[connection signal="body_entered" from="Cenario/Puzzle1PA/Pilar4/AreaInteracao" to="Cenario/Puzzle1PA/Pilar4" method="_on_area_interacao_body_entered"]
+[connection signal="body_exited" from="Cenario/Puzzle1PA/Pilar4/AreaInteracao" to="Cenario/Puzzle1PA/Pilar4" method="_on_area_interacao_body_exited"]

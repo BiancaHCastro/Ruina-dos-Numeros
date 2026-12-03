@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c7v7ma88ll3oo"
+path="res://.godot/imported/The Icy Cave.mp3-549bbeea3a3106ee6fae570c1756e25b.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/The Icy Cave.mp3"
+dest_files=["res://.godot/imported/The Icy Cave.mp3-549bbeea3a3106ee6fae570c1756e25b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

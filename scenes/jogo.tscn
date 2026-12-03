@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://bjoyyqyd6nk0c"]
+
+[ext_resource type="Script" uid="uid://360qtaq1hr5n" path="res://scripts/jogo.gd" id="1_kxg5b"]
+[ext_resource type="Texture2D" uid="uid://wpofy46pcnr1" path="res://assets/Sprites/Imagem_masmorra.jpeg" id="2_sq8yp"]
+[ext_resource type="FontFile" uid="uid://dm3ch1vmt4ixr" path="res://assets/Fonts/font.ttf" id="3_1b3iq"]
+[ext_resource type="FontFile" uid="uid://cqtp32v5yu56" path="res://assets/Fonts/PixelifySans-VariableFont_wght.ttf" id="3_k05ng"]
+[ext_resource type="AudioStream" uid="uid://c7v7ma88ll3oo" path="res://assets/audio/The Icy Cave.mp3" id="5_0c0ry"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wa8a0"]
+bg_color = Color(0.0627451, 0.101960786, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1b3iq"]
+bg_color = Color(0.0627451, 0.101960786, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+border_blend = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0c0ry"]
+bg_color = Color(0.043137256, 0.015686275, 0.11372549, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k05ng"]
+bg_color = Color(0.22352941, 0.12941177, 0.41960785, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4sjka"]
+bg_color = Color(0.0627451, 0.101960786, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogo8m"]
+bg_color = Color(0.043742523, 0.016076155, 0.1136115, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8i8hp"]
+bg_color = Color(0.22352941, 0.12941177, 0.41960785, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gsaar"]
+bg_color = Color(0.0627451, 0.101960786, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_drirx"]
+bg_color = Color(0.043137256, 0.015686275, 0.11372549, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qbbxf"]
+bg_color = Color(0.22352941, 0.12941177, 0.41960785, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t8n7k"]
+bg_color = Color(0.0627451, 0.101960786, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y6f35"]
+bg_color = Color(0.043137256, 0.015686275, 0.11372549, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_avosf"]
+bg_color = Color(0.22352941, 0.12941177, 0.41960785, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22352941, 0.48235294, 1, 1)
+
+[node name="Jogo" type="Control" unique_id=2016132504]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kxg5b")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=2123166068]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_sq8yp")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1263972371]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=916429067]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TituloLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1194198165]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_k05ng")
+text = "A RUÍNA DOS NÚMEROS"
+
+[node name="ProgressoLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1981814086]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+text = "Questão 1 de 10"
+
+[node name="PainelPerguntas" type="PanelContainer" parent="CenterContainer/VBoxContainer" unique_id=1063676232]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wa8a0")
+
+[node name="PerguntaLabel" type="Label" parent="CenterContainer/VBoxContainer/PainelPerguntas" unique_id=283587815]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+text = "3, 7, 11, 15, ... Qual é o próximo termo?"
+autowrap_mode = 2
+
+[node name="Alternativas" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=327560424]
+layout_mode = 2
+
+[node name="OpcaoA" type="Button" parent="CenterContainer/VBoxContainer/Alternativas" unique_id=2130723518]
+custom_minimum_size = Vector2(280, 44)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_1b3iq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0c0ry")
+theme_override_styles/hover = SubResource("StyleBoxFlat_k05ng")
+text = "19"
+
+[node name="OpcaoB" type="Button" parent="CenterContainer/VBoxContainer/Alternativas" unique_id=1609750428]
+custom_minimum_size = Vector2(280, 44)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_4sjka")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ogo8m")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8i8hp")
+text = "18"
+
+[node name="OpcaoC" type="Button" parent="CenterContainer/VBoxContainer/Alternativas" unique_id=790001093]
+custom_minimum_size = Vector2(280, 44)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gsaar")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_drirx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbbxf")
+text = "20"
+
+[node name="OpcaoD" type="Button" parent="CenterContainer/VBoxContainer/Alternativas" unique_id=815011202]
+custom_minimum_size = Vector2(280, 44)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_t8n7k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_y6f35")
+theme_override_styles/hover = SubResource("StyleBoxFlat_avosf")
+text = "21"
+
+[node name="FeedbackLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=423235350]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_k05ng")
+text = "Escolha uma resposta.
+"
+autowrap_mode = 2
+
+[node name="ProximaButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=231319612]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1b3iq")
+text = "Próxima questão"
+
+[node name="AmbienteQuiz" type="AudioStreamPlayer2D" parent="." unique_id=1806174074]
+visible = false
+stream = ExtResource("5_0c0ry")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
